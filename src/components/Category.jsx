@@ -1,9 +1,11 @@
 import React, { useContext } from "react";
 import { categories } from "../assets/assets";
 import { AppContext } from "../Context/AppContext";
+import { useNavigate } from "react-router-dom";
 
 function Category() {
-  const { navigate } = useContext(AppContext);
+  const navigate=useNavigate()
+  // const { navigate } = useContext(AppContext);
   return (
     <div className="mt-16">
       <h1 className="text-2xl font-medium md:text-3xl">Categories</h1>
