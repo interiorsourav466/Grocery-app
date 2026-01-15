@@ -1,16 +1,41 @@
-# React + Vite
+# 🛒 Grocery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive grocery list web application built with **React**, **Tailwind CSS**, and deployed using **Vercel**.  
+This app allows users to add, edit, and delete grocery items with smooth animations and a clean UI.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://grocery-app-sigma.vercel.app  
+🔗 **Source Code:** https://github.com/interiorsourav466/Grocery-app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📝 Add, edit, and delete grocery items
+- 📌 Persistent storage with localStorage
+- ⚡ Smooth UI transitions
+- 📱 Mobile-first responsive design
+- 🌙 Dark / Light mode support
+- 🧠 Built with React Hooks
+- 📦 Deployed on Vercel
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **React (Vite)**
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
+- **localStorage** for persistence
+- **Vercel** for deployment
+- **GitHub** for version control
+
+---
+
+## 🚀 Getting Started (Local Setup)
+
+Follow these steps to run the project locally:
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/interiorsourav466/Grocery-app.git
+cd Grocery-app
